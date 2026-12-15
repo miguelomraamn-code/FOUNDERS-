@@ -1,0 +1,6 @@
+{
+  "name": "Founders Gym",
+  "description": "Sistema integral de gestión para gimnasios en Guinea Ecuatorial: app móvil de recepción con check-in QR sin internet y panel del dueño en FCFA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
